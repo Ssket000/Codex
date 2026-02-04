@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GBT Air | Flight Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#">
+          <span class="logo">✈️</span>
+          <span class="brand-name">GBT Air</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Login</a></li>
+          <li><a class="button" href="#">Sign Up</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <div class="hero-content">
+            <span class="eyebrow">Premium Economy Saver</span>
+            <h1>Flyer, the Sky Fairies are calling you</h1>
+            <p class="hero-subtitle">
+              Plan a smooth journey with GBT Air. Sign up, search routes, and
+              book your flight in minutes with instant confirmation.
+            </p>
+
+            <form class="booking-form">
+              <div class="field">
+                <label for="from">From</label>
+                <input id="from" type="text" placeholder="Fly GbtAir, Airport" />
+              </div>
+              <div class="field">
+                <label for="to">To</label>
+                <input id="to" type="text" placeholder="Sky Fairies, Airport" />
+              </div>
+              <div class="field">
+                <label for="depart">Departure</label>
+                <input id="depart" type="date" />
+              </div>
+              <div class="field">
+                <label for="return">Return</label>
+                <input id="return" type="date" />
+              </div>
+              <div class="field">
+                <label for="passengers">Travellers</label>
+                <select id="passengers">
+                  <option>1 Adult</option>
+                  <option>2 Adults</option>
+                  <option>3 Adults</option>
+                  <option>Family (4)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="class">Class</label>
+                <select id="class">
+                  <option>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business</option>
+                  <option>First</option>
+                </select>
+              </div>
+              <button class="cta" type="submit">Discover Your Flights</button>
+            </form>
+
+            <div class="hero-stats">
+              <div>
+                <strong>180+</strong>
+                <span>Destinations</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>Support</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Traveler Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket">
+            <div class="ticket-header">
+              <span>Premium Economy Saver</span>
+              <span class="route">FGA ✈︎ SFA</span>
+            </div>
+            <div class="ticket-body">
+              <div>
+                <span class="ticket-label">Passenger</span>
+                <span class="ticket-value">GBT Air</span>
+              </div>
+              <div>
+                <span class="ticket-label">Date</span>
+                <span class="ticket-value">14 Feb</span>
+              </div>
+              <div>
+                <span class="ticket-label">Flight</span>
+                <span class="ticket-value">#5486626661</span>
+              </div>
+              <div>
+                <span class="ticket-label">Gate</span>
+                <span class="ticket-value">20 A</span>
+              </div>
+              <div>
+                <span class="ticket-label">Class</span>
+                <span class="ticket-value">Premium Economy</span>
+              </div>
+              <div>
+                <span class="ticket-label">Seats</span>
+                <span class="ticket-value">5B - 11B</span>
+              </div>
+            </div>
+            <div class="barcode"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sectors">
+        <div class="section-title">
+          <div>
+            <span class="kicker">Top Sectors</span>
+            <h2>Explore top sectors</h2>
+          </div>
+          <div class="controls">
+            <button class="control">‹</button>
+            <button class="control active">›</button>
+          </div>
+        </div>
+
+        <div class="sector-grid">
+          <article class="sector-card">
+            <div class="sector-image image-one" aria-hidden="true"></div>
+            <div class="sector-info">
+              <span>BOM to PAT</span>
+              <button aria-label="View route">↗</button>
+            </div>
+          </article>
+          <article class="sector-card">
+            <div class="sector-image image-two" aria-hidden="true"></div>
+            <div class="sector-info">
+              <span>BLR to LKO</span>
+              <button aria-label="View route">↗</button>
+            </div>
+          </article>
+          <article class="sector-card">
+            <div class="sector-image image-three" aria-hidden="true"></div>
+            <div class="sector-info">
+              <span>DEL to IXB</span>
+              <button aria-label="View route">↗</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <div class="section-title">
+          <h2>Why book using GBT Air</h2>
+        </div>
+        <div class="benefit-grid">
+          <article>
+            <span class="icon">🛫</span>
+            <h3>Instant Group Tickets</h3>
+            <p>
+              Enjoy instant, paperless tickets for your entire party—no waiting,
+              no hassle. Save time and keep your group moving together.
+            </p>
+          </article>
+          <article>
+            <span class="icon">🧾</span>
+            <h3>Trusted Booking</h3>
+            <p>
+              Real-time availability and pricing. It integrates with live
+              inventory systems for updates, reducing the risk of errors or
+              overbooking.
+            </p>
+          </article>
+          <article>
+            <span class="icon">🔒</span>
+            <h3>Secure Payment</h3>
+            <p>
+              GBT Air uses payment tokenization to replace sensitive card
+              details, with secure tools for fraud detection.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="partners">
+        <div class="section-title">
+          <span class="kicker">Partner airlines</span>
+          <p>
+            Through our extensive collaboration with more than 10+ leading
+            airlines worldwide connecting you to any destination you want between
+            countries and cities.
+          </p>
+        </div>
+        <div class="partner-logos">
+          <span>IndiGo</span>
+          <span>Air India Express</span>
+          <span>Akasa Air</span>
+          <span>SpiceJet</span>
+          <span>Air India</span>
+        </div>
+      </section>
+
+      <section class="subscribe">
+        <div class="subscribe-card">
+          <h2>Subscribe</h2>
+          <p>to Get Notified About Latest Deals &amp; Offers</p>
+          <form>
+            <input type="email" placeholder="Email Address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h4>GBTAir</h4>
+        <a href="#">About us</a>
+        <a href="#">Contact us</a>
+      </div>
+      <div>
+        <h4>Social Media</h4>
+        <span>instagram.com/gbtair2</span>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <span>info@flygbtair.com</span>
+        <span>73499 91995</span>
+      </div>
+    </footer>
+  </body>
+</html>
